@@ -1,2 +1,14 @@
-# app-dev
-My first repository
+# The Terminator
+## Year: 1985
+
+**Description:**
+> Disguised as a human, a cyborg assassin known as a Terminator (Arnold Schwarzenegger) travels from 2029 to 1984 to kill Sarah Connor (Linda Hamilton). Sent to protect Sarah is Kyle Reese (Michael Biehn), who divulges the coming of Skynet, an artificial intelligence system that will spark a nuclear holocaust. Sarah is targeted because Skynet knows that her unborn son will lead the fight against them. With the virtually unstoppable Terminator in hot pursuit, she and Kyle attempt to escape.
+
+**Cast:**
+> **Director:** James Cameron
+
+> **Writers:** James Cameron, Gale Anne, HurdWilliam Wisher
+
+> **Stars:** Arnold Schwarzenegger, Linda Hamilton, Michael Biehn
+
+[Link to IMDb Page](https://www.imdb.com/title/tt0088247/)
